@@ -1,0 +1,14 @@
+
+# Temporary and system files
+~$*.xlsx
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+
+# Environment variables and secrets
+.env
